@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+🚀 GenderApp
 
-## Getting Started
+A modern Next.js application that predicts gender based on a given name using the Genderize API
+.
+Built with custom CSS, glowing animations, and sleek UI components.
 
-First, run the development server:
+✨ Features
 
-```bash
+🌐 Next.js App Router (Server + Client Components)
+
+🔮 Predict gender, probability, and sample count from Genderize API
+
+🎨 Custom CSS styling (no Tailwind)
+
+🌈 Animated glowing Navbar & Footer
+
+⚡ Smooth hover effects & transitions
+
+📱 Responsive design (works on desktop & mobile)
+
+📂 Project Structure
+
+genderapp/
+│
+├── app/
+│   ├── globals.css        # Global styles
+│   ├── layout.js          # Root layout with Navbar & Footer
+│   ├── page.js            # Home page
+│   └── gender/
+│       ├── page.js        # Gender Predictor page (client component)
+│       └── Gender.css     # Styles for gender form & results
+│
+├── components/
+│   ├── Navbar.js          # Top navigation bar
+│   └── Footer.js          # Footer with glowing effect
+│
+├── package.json
+└── README.md
+
+⚙️ Installation
+
+Clone the repo:
+git clone https://github.com/yourusername/genderapp.git
+cd genderapp
+
+Install dependencies:
+npm install
+
+Run the development server:
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+🔮 Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Navigate to the Predict page.
 
-## Learn More
+Enter a name (e.g., peter).
 
-To learn more about Next.js, take a look at the following resources:
+Get results with:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Gender → male/female
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Probability → prediction confidence (%)
 
-## Deploy on Vercel
+Count → number of samples from dataset
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Name → the searched name
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+🎨 Styling & Animations
+
+Navbar → sticky top, gradient logo, animated glowing underline on hover
+
+Footer → animated glowing border effect with gradient brand text
+
+Forms & Cards → smooth hover, shadows, fade-in animations
+
+📜 License
+
+MIT License © 2025 — Built with ❤️ using Next.js
+Ahmed Ayoub
